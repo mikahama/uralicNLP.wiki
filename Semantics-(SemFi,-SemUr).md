@@ -1,6 +1,6 @@
 # What is SemFi and SemUr
 
-[SemFi](https://zenodo.org/record/1463685) is a collection of Finnish words and their syntactic relations. SemFi stores the strength of the syntactic relations between words. SemUr is a collection of automatically translated versions of SemFi for other Uralic languages.
+[SemFi](https://zenodo.org/record/1463685) is a collection of Finnish words and their syntactic relations. SemFi stores the strength of the syntactic relations between words. [SemUr](https://zenodo.org/record/1463688) is a collection of automatically translated versions of SemFi for other Uralic languages.
 
 # Downloading the models
 Use the following script to download the semantic databases
