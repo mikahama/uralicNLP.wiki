@@ -8,6 +8,8 @@ If you want to use the latest neural parser, make sure you run it on docker like
 
 	docker run -d -p 9876:7689 turkunlp/turku-neural-parser:finnish-cpu-plaintext-server
 
+Note: [If the neural parser hangs, you need to follow these instructions](https://github.com/TurkuNLP/Turku-neural-parser-pipeline/issues/15).
+
 # Dependency parsing
 
 	from uralicNLP import dependency
