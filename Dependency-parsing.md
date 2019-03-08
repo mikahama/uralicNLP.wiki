@@ -7,3 +7,10 @@ UralicNLP currently supports only Finnish for dependency parsing. It requires th
 If you want to use the latest neural parser, make sure you run it on docker like so
 
 	docker run -d -p 9876:7689 turkunlp/turku-neural-parser:finnish-cpu-plaintext-server
+
+# Dependency parsing
+
+	from uralicNLP import dependency
+	ud = dependency.parse_text("kissa nauroi kovaa\nLehmä lauloi", "fin")
+
+The result will be returned as [a UD_collection object](https://github.com/mikahama/uralicNLP/wiki/UD-parser). If the docker is running in some other port than 9876 or on another server, you can specify that in the *url* parameter `dependency.parse_text(text, "fin", url="http://localhost:9876")`.
