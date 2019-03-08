@@ -6,4 +6,4 @@ UralicNLP currently supports only Finnish for dependency parsing. It requires th
 
 If you want to use the latest neural parser, make sure you run it on docker like so
 
-	docker run -d -p 15000:9876 turkunlp/turku-neural-parser:finnish-cpu-plaintext-server
+	docker run -d -p 9876:7689 turkunlp/turku-neural-parser:finnish-cpu-plaintext-server
