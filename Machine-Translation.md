@@ -11,8 +11,11 @@ Translator objects have two methods *get_languages()* and *translate(text, sourc
 
 ## Apertium
 
+UralicNLP supports the API of Apertium based translators
+
 	from uralicNLP.translate import *
 	translator = ApertiumGiellateknoTranslator()
 	translator.translate("kissa juoksee kovaa", "fin","sme")
 	>> u"gáhttu viehká garrasa"
 
+The previous example uses the [Giellatekno Apertium](https://gtweb.uit.no/), other possible translators are [ApertiumBetaTranslator()](http://beta.apertium.org/), [ApertiumStableTranslator()](https://www.apertium.org), [ApertiumJorgalTranslator()](http://gtweb.uit.no/jorgal) and ApertiumLocalhostTranslator() for a local installation of Apertium. It is also possible to initialize an ApertiumTranslator with a custom URL `ApertiumTranslator("http://yourapertium.com/apy/")`.
