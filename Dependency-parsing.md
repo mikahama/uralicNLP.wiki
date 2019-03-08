@@ -4,11 +4,15 @@ UralicNLP provides a Python binding to Turku Finnish Dependency Parser and [Turk
 
 UralicNLP currently supports only Finnish for dependency parsing. It requires the [Turku Dependency Parser Docker](https://hub.docker.com/r/kazhar/finnish-dep-parser/) to be configured and running.
 
-If you want to use the latest neural parser, make sure you run it on docker like so
+If you want to use the latest neural parser, make sure you run it on docker like so **slower**
 
 	docker run -d -p 9876:7689 turkunlp/turku-neural-parser:finnish-cpu-plaintext-server
 
 Note: [If the neural parser hangs, you need to follow these instructions](https://github.com/TurkuNLP/Turku-neural-parser-pipeline/issues/15).
+
+The older statistical parser can be used by running **(faster)**
+
+	docker run --restart always -d -p 0.0.0.0:9876:9876 kazhar/finnish-dep-parser
 
 # Dependency parsing
 
