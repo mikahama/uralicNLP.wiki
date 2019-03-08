@@ -19,3 +19,12 @@ UralicNLP supports the API of Apertium based translators
 	>> u"gáhttu viehká garrasa"
 
 The previous example uses the [Giellatekno Apertium](http://gtweb.uit.no/mt-testing/), other possible translators are [ApertiumBetaTranslator()](http://beta.apertium.org/), [ApertiumStableTranslator()](https://www.apertium.org), [ApertiumJorgalTranslator()](http://gtweb.uit.no/jorgal) and ApertiumLocalhostTranslator() for a local installation of Apertium. It is also possible to initialize an ApertiumTranslator with a custom URL `ApertiumTranslator("http://yourapertium.com/apy/")`.
+
+## Yandex
+
+Yandex translator requires [a Yandex API key](https://translate.yandex.com/developers/keys) to function.
+
+	from uralicNLP.translate import *
+	api_key = "your-api-key"
+	translator = YandexTranslator(api_key)
+	translator.translate("kissa juoksee puuhun", "fi", "ru")
