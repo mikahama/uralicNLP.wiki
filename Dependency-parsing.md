@@ -17,6 +17,18 @@ The older statistical parser can be used by running **(faster)**
 # Dependency parsing
 
 	from uralicNLP import dependency
-	ud = dependency.parse_text("kissa nauroi kovaa\nLehmä lauloi", "fin")
+	ud = dependency.parse_text("kissa nauroi kovaa\nLehmä lauloi ainiaan", "fin")
+	for sentence in ud:
+		for word in sentence:
+			print word.pos, word.lemma, word.get_attribute("deprel")
+		print "---"
+	>>NOUN kissa nsubj
+	>>VERB nauraa root
+	>>ADJ kova obj
+	>>---
+	>>NOUN lehmä nsubj
+	>>VERB laulaa root
+	>>ADV ainiaan advmod
+	>>---
 
 The result will be returned as [a UD_collection object](https://github.com/mikahama/uralicNLP/wiki/UD-parser). If the docker is running in some other port than 9876 or on another server, you can specify that in the *url* parameter `dependency.parse_text(text, "fin", url="http://localhost:9876")`.
