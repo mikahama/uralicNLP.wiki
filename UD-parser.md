@@ -5,6 +5,12 @@ First you need to parse the CoNLL-U formatted file into a UD collection.
     from uralicNLP.ud_tools import UD_collection
     ud = UD_collection(codecs.open("file.conllu", encoding="utf-8"))
 
+You can loop sentences and words in a UD collection
+
+	for sentence in ud:
+		for word in sentence:
+			print word.pos, word.lemma, word.get_attribute("deprel")
+
 For an individual sentence, you can parse it as
 
     from uralicNLP.ud_tools import parse_sentence
