@@ -1,1 +1,1 @@
-[uralicNLP](https://github.com/mikahama/uralicNLP) is a library by [Mika Hämäläinen](https://mikakalevi.com).
+[UralicNLP](https://github.com/mikahama/uralicNLP) is a library by [Mika Hämäläinen](https://mikakalevi.com).
