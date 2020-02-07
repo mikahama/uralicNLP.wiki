@@ -3,13 +3,16 @@
 [SemFi](https://zenodo.org/record/1463685) is a collection of Finnish words and their syntactic relations. SemFi stores the strength of the syntactic relations between words. [SemUr](https://zenodo.org/record/1463688) is a collection of automatically translated versions of SemFi for other Uralic languages.
 
 # Downloading the models
-Use the following script to download the semantic databases
+On command line:
+
+    python -m uralicNLP.download --languages fin --semfi
+
+Use the following script to download the semantic databases in Python:
 
     from uralicNLP import semfi
-    lang = "fin"
-    semfi.download(lang)
+    semfi.download("fin)
 
-Use `semfi.supported_languages()` to list the possible values for _lang_.
+Use `semfi.supported_languages()` to list the supported languages.
 
 # Queries
 
