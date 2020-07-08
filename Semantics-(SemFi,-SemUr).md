@@ -16,7 +16,7 @@ Use `semfi.supported_languages()` to list the supported languages.
 
 # Queries
 
-## Lookup a word
+## Look a word up
 You can find information stored in SemFi about words with their lemma and pos.
 
     semfi.get_word("kissa","N", "fin")
