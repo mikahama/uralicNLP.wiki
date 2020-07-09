@@ -1,4 +1,4 @@
-The uralicApi.string_processing module has the following methods:
+The uralicNLP.string_processing module has the following methods:
 
 ## char_split
 
