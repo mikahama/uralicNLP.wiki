@@ -15,7 +15,7 @@ In short, it takes a string and returns a list split in characters.
 
 ## filter_arabic
 
-This return the parts of text that are written with Arabic characters. 
+This return the parts of text that are written in Arabic. 
 The parameters are 
 - *text* The text to process
 - *keep_vowels=True* Whether diacritics should be removed
