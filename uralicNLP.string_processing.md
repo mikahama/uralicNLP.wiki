@@ -19,6 +19,6 @@ This return the parts of text that are written with Arabic characters.
 The parameters are 
 - *text* The text to process
 - *keep_vowels=True* Whether diacritics should be removed
-- *combine_by=""* Joins the Arabic text fragments by this string
+- *combine_by=""* Joins the Arabic text fragments by this string, could be set to a space
 
 
