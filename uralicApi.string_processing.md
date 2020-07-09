@@ -1,0 +1,1 @@
+The uralicApi.string_processing module has the following methods:
