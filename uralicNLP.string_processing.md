@@ -21,4 +21,8 @@ The parameters are
 - *keep_vowels=True* Whether diacritics should be removed
 - *combine_by=""* Joins the Arabic text fragments by this string, could be set to a space
 
+      from uralicNLP import string_processing
+      a = "تحميل PDF"
+      string_processing.filter_arabic(a)
+      >> تحميل
 
