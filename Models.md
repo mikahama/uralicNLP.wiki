@@ -19,3 +19,10 @@ The above snippet downloads all the models for Finnish. Run with sudo privileges
     print uralicApi.__model_base_folders()
 
 Gives you the list of the possible locations for the models. If you want to create your own models, just create a subdirectory in any of these locations by the three letter language code of your language. Name your models as *generator*, *analyser* and *cg* without file extensions.
+
+## Uninstalling models
+
+If you want to free up some space, or end up getting confused which models will be loaded when uralicNLP is used, you can also uninstall models easily
+
+    from uralicNLP import uralicApi
+    uralicApi.uninstall("fin")
