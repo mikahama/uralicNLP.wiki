@@ -1,5 +1,13 @@
 The uralicNLP.string_processing module has the following methods:
 
+## iso_to_name
+
+Returns the English name for the language ISO code
+
+      from uralicNLP import string_processing
+      string_processing.iso_to_name("kpv")
+      >> Komi-Zyrian
+
 ## char_split
 
 Splits words into characters better than Python's own " ".join("") method. This tries to maintain diacritics with the character they belong to instead of separating them. Take a look at the following example:
