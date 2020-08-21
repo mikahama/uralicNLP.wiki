@@ -26,3 +26,12 @@ If you want to free up some space, or end up getting confused which models will 
 
     from uralicNLP import uralicApi
     uralicApi.uninstall("fin")
+
+## Using your own transducers
+
+It is possible to use your own transducer file on uralicNLP by passing a *filename* parameter
+
+    from uralicNLP import uralicApi
+    uralicApi.generate("kissa+N+Pl+Nom", "fin", filename="/path_to_your/transducer.hfstol")
+    uralicApi.analyze("kissat", "fin", filename="/path_to_your/transducer.hfstol")
+    uralicApi.lemmatize("kissat", "fin", filename="/path_to_your/transducer.hfstol")
