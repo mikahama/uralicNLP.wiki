@@ -25,7 +25,7 @@ If you are interested in training your own models, you can get all inflectional 
     from uralicNLP import uralicApi
     uralicApi.get_all_forms("kissa", "N", "fin")
 
-Just pass a lemma, its part of speech and language.
+Just pass a lemma, its part of speech and language. Other possible arguments are _descriptive=True_ (picks a descriptive or a normative FST), _limit_forms=-1_ (how many forms to generate) and _filter_out=["#", "+Der", "+Cmp","+Err"]_ (the tags you do not want in the output)
 
 # Cite
 
