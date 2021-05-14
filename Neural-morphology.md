@@ -15,6 +15,8 @@ Just pass _neural_fallback=True_ to your favorite functions:
     >> [('koirailen', 0.0)]
     uralicApi.analyze("hörpähdin", "fin", neural_fallback=True)
     >> [('hörpähtää+V+Act+Ind+Prt+Sg1', 0.0)]
+    uralicApi.lemmatize("nirhautan", "fin", neural_fallback=True)
+    >> ['nirhauttaa']
 
 # Data for training
 
