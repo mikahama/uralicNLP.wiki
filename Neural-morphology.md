@@ -29,4 +29,4 @@ Just pass a lemma, its part of speech and language. Other possible arguments are
 
 # Cite
 
-Hämäläinen, M., Partanen, N., Rueter, J., & Alnajjar, K. (2021). Neural Morphology Dataset and Models for Multiple Languages, from the Large to the Endangered. In Proceedings of the 23rd Nordic Conference on Computational Linguistics (NoDaLiDa 2021)
+Hämäläinen, M., Partanen, N., Rueter, J., & Alnajjar, K. (2021). [Neural Morphology Dataset and Models for Multiple Languages, from the Large to the Endangered](https://www.researchgate.net/publication/351848801_Neural_Morphology_Dataset_and_Models_for_Multiple_Languages_from_the_Large_to_the_Endangered). In Proceedings of the 23rd Nordic Conference on Computational Linguistics (NoDaLiDa 2021)
