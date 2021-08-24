@@ -10,7 +10,7 @@ On command line:
 Use the following script to download the semantic databases in Python:
 
     from uralicNLP import semfi
-    semfi.download("fin)
+    semfi.download("fin")
 
 Use `semfi.supported_languages()` to list the supported languages.
 
