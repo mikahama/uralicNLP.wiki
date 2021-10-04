@@ -18,6 +18,8 @@ Just pass _neural_fallback=True_ to your favorite functions:
     uralicApi.lemmatize("nirhautan", "fin", neural_fallback=True)
     >> ['nirhauttaa']
 
+The methods also take in a parameter *n_best* that is 1 by default. Increasing the value will make the neural model predict more candidates. This is potentially useful for homonyms.
+
 # Data for training
 
 If you are interested in training your own models, you can get all inflectional forms for a word by running the following:
