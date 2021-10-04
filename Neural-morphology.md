@@ -12,9 +12,9 @@ Just pass _neural_fallback=True_ to your favorite functions:
 
     from uralicNLP import uralicApi
     uralicApi.generate("koirailla+V+Act+Ind+Prs+Sg1", "fin", neural_fallback=True)
-    >> [('koirailen', 0.0)]
+    >> [('koirailen', -0.0015927295899018645)]
     uralicApi.analyze("hörpähdin", "fin", neural_fallback=True)
-    >> [('hörpähtää+V+Act+Ind+Prt+Sg1', 0.0)]
+    >> [('hörpähtää+V+Act+Ind+Prt+Sg1', -0.27097199857234955)]
     uralicApi.lemmatize("nirhautan", "fin", neural_fallback=True)
     >> ['nirhauttaa']
 
