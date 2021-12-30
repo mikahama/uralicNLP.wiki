@@ -1,6 +1,6 @@
 # Tokenization
 
-Tokenization is an important NLP task that can be done on the level of words or sentences. UralicNLP comes with a functionality for tokenizing text.
+Tokenization is an important NLP task that can be done on the level of words or sentences. UralicNLP comes with a functionality for tokenizing text. UralicNLP can handle abbreviations in all languages that are supported by the [Universal Dependencies project](https://universaldependencies.org/).
 
 ## Full tokenization
 
