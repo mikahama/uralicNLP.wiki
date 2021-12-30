@@ -4,7 +4,7 @@
 
 UralicNLP can currently use three different kinds of models: HFST morphological generator, HFST morphological analyser and constraint grammar disambiguator. The HFST models are available for all the supported languages, while the CGs are limited to only a few languages. 
 
-The models originate from [the Giellatekno repository](https://victorio.uit.no/langtech/trunk/) and their copyrights belong to the respective authors, however everything in the Giellatekno repository is open source.
+The models originate mostly from [the Giellatekno repository](https://victorio.uit.no/langtech/trunk/) and [Apertium](https://github.com/apertium). Their copyrights belong to the respective authors, however everything provided by Giellatekno and Apertium is open source.
 
 ## Downloading models
 
