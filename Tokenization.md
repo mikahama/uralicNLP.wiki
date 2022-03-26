@@ -41,7 +41,8 @@ UralicNLP has a special method that tokenizes and lemmatizes Arabic text. The in
 
 	from uralicNLP import tokenizer
 	tokenizer.tokenize_arabic("ومن الناس من يقول آمنا بالله وباليوم الآخر وما هم بمؤمنين")
-	>> [['وَ', 'مَنّ', 'الناس', 'مَنّ', 'قال', 'آمنا', 'بِ', 'الله', 'وَ', 'بـ', 'يوم', 'ال', 'آخر', 'وَ', 'ما', 'هم', 'بِ', 'مؤمن']] # Web browsers may show this list in an inverted order the first element is وَ
+	>> [['وَ', 'مَنّ', 'الناس', 'مَنّ', 'قال', 'آمنا', 'بِ', 'الله', 'وَ', 'بـ', 'يوم', 'ال', 'آخر', 'وَ', 'ما', 'هم', 'بِ', 'مؤمن']]
+	# Web browsers may show this list in an inverted order; the first element is وَ
 
 The method relies on the Arabic FST which needs to be downloaded using
 
