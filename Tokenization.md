@@ -34,3 +34,15 @@ One can also get a list of words without sentence boundaries:
 	>> ['My', 'dog', 'ran', '.', 'Then', 'a', 'cat', 'showed', 'up', '!']
 
 This returns a list of words.
+
+## Tokenize Arabic
+
+UralicNLP has a special method that tokenizes and lemmatizes Arabic text. The input and output are the same as for the full tokenizer.
+
+	from uralicNLP import tokenizer
+	tokenizer.tokenize_arabic("ومن الناس من يقول آمنا بالله وباليوم الآخر وما هم بمؤمنين")
+	>> [['وَ', 'مَنّ', 'الناس', 'مَنّ', 'قال', 'آمنا', 'بِ', 'الله', 'وَ', 'بـ', 'يوم', 'ال', 'آخر', 'وَ', 'ما', 'هم', 'بِ', 'مؤمن']]
+
+The method relies on the Arabic FST which needs to be downloaded using
+
+	python3 -m uralicNLP.download -l ara
