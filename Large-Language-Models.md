@@ -22,3 +22,12 @@ To use Gemini, you need to `pip install google-generativeai`. [Get the API key f
     llm = get_llm("gemini", "YOUR API KEY", model="gemini-1.5-flash")
     llm.prompt("What is Erzya?")
     >>"Erzya is a **Finno-Ugric language** and the **cultural identity** of the **Erzya people**, one of the two main groups within the Mordvinic people. ..."
+
+# Mistral
+
+To use Mistral, you need to `pip install mistralai`
+
+    from uralicNLP.llm import get_llm
+    llm = get_llm("mistral", "YOUR API KEY", model="mistral-small-latest")
+    llm.prompt("What is Komi-Zyrian?")
+    >>"Komi-Zyrian, often simply referred to as Komi, is a Uralic language spoken in the Komi Republic and some other regions of Russia. ..."
