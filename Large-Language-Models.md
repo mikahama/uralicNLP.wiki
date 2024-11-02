@@ -31,3 +31,12 @@ To use Mistral, you need to `pip install mistralai`
     llm = get_llm("mistral", "YOUR API KEY", model="mistral-small-latest")
     llm.prompt("What is Komi-Zyrian?")
     >>"Komi-Zyrian, often simply referred to as Komi, is a Uralic language spoken in the Komi Republic and some other regions of Russia. ..."
+
+# Local models
+
+To use models from Hugging Face, you need to `pip install transformers`
+
+    from uralicNLP.llm import get_llm
+    llm = get_llm("microsoft/Phi-3.5-mini-instruct")
+    llm.prompt("What is Livonian?")
+    >>""
