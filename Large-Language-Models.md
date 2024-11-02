@@ -7,3 +7,9 @@ To put it simply, you can just do:
 
 # ChatGPT
 
+To use ChatGPT, you need to `pip install openai`
+
+    from uralicNLP.llm import get_llm
+    llm = get_llm("chatgpt", "YOUR API KEY", model="gpt-4o")
+    llm.prompt("What is Skolt Sami?")
+    >>"Skolt Sami is a Uralic, Sami language spoken by the Skolt Sami people, a small indigenous Finno-Ugric ethnic group ..."
