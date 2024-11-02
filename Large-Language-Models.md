@@ -13,3 +13,12 @@ To use ChatGPT, you need to `pip install openai`
     llm = get_llm("chatgpt", "YOUR API KEY", model="gpt-4o")
     llm.prompt("What is Skolt Sami?")
     >>"Skolt Sami is a Uralic, Sami language spoken by the Skolt Sami people, a small indigenous Finno-Ugric ethnic group ..."
+
+# Gemini
+
+To use Gemini, you need to `pip install google-generativeai`. [Get the API key from AI Studio](https://aistudio.google.com/app/apikey).
+
+    from uralicNLP.llm import get_llm
+    llm = get_llm("gemini", "YOUR API KEY", model="gemini-1.5-flash")
+    llm.prompt("What is Erzya?")
+    >>"Erzya is a **Finno-Ugric language** and the **cultural identity** of the **Erzya people**, one of the two main groups within the Mordvinic people. ..."
