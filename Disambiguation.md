@@ -2,7 +2,7 @@ This section covers rule-based disambiguation and LLM-based disambiguation.
 
 # LLM-based disambiguation
 
-You can use an LLM to disambiguate a sentence. This uses FSTs to analyze every word in the sentence, a dictionary to translate every word to a majority language and an LLM. Dictionary look-up is very slow unless you configure MongoDB, [see some instructions in the main readme](https://github.com/mikahama/uralicNLP/tree/master?tab=readme-ov-file#fast-dictionary-look-ups).
+You can use an LLM to disambiguate a sentence. This uses FSTs to analyze every word in the sentence, a dictionary to translate every word to a majority language and an LLM. Dictionary look-up is very slow unless you configure MongoDB, [see some instructions in the main readme](https://github.com/mikahama/uralicNLP/tree/master?tab=readme-ov-file#fast-dictionary-look-ups). In this case, pass _backend=MongoDictionary_ to _disambiguate_sentence_. 
 
     from uralicNLP.llm import get_llm, disambiguate_sentence
     llm = get_llm("chatgpt", "YOUR OPENAI API KEY")
@@ -14,7 +14,7 @@ You can use an LLM to disambiguate a sentence. This uses FSTs to analyze every w
 
 In this example, the first parameter is the Erzya sentence to be disambiguated, the second parameter is the language code of Erzya (myv), the third language code is the code of the majority language to translate Erzya words to. In this case, it is Finnish (fin).
 
-You may also pass raise_exceptions=True, in which case the process will result in an exception if some of the words are not in the FST or in the dictionary.
+You may also pass _raise_exceptions=True_, in which case the process will result in an exception if some of the words are not in the FST or in the dictionary.
 
 # Rule-based disambiguation with CG
 
