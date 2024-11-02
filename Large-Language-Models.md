@@ -39,4 +39,4 @@ To use models from Hugging Face, you need to `pip install transformers`
     from uralicNLP.llm import get_llm
     llm = get_llm("microsoft/Phi-3.5-mini-instruct")
     llm.prompt("What is Livonian?")
-    >>""
+    >>"What is Livonian? Livonian is an extinct Finnic language that was histor"
