@@ -7,6 +7,7 @@ To put it simply, you can just do:
     llm.embed("My great sentence")
     >>[-0.1803697, 1.1973963, 0.5283669, 1.5049516, -0.27077377...]
 
+
 # ChatGPT
 
 To use ChatGPT, you need to `pip install openai`
@@ -92,3 +93,14 @@ You can also get embeddings like so
     >>[-0.1803697, 1.1973963, 0.5283669, 1.5049516, -0.27077377...]
 
 It is possible to pass _device_ to _get_llm()_. _device=1_ would use the first CUDA device. By default, the value is _device=-1_, which uses CPU.
+
+# Embeddings for an endangered language
+
+Every LLM object also has a method called _embed_endangered()_. This method takes in text in an endangered language, iso code of the endangered language and iso code of a large language for dictionary-based translation.
+
+    from uralicNLP.llm import get_llm
+    llm = get_llm("microsoft/Phi-3.5-mini-instruct")
+    llm.embed_endangered("Näʹde täävtõõđi âʹtte peeʹlljid pärnnses täävtõõđi.", "sms", "fin")
+    >>[-0.1803697, 1.1973963, 0.5283669, 1.5049516, -0.27077377...]
+
+The above example is for Skolt Sami (sms) using Finnish (fin) translations. The method will work on any LLM that supports _embed()_ method.
