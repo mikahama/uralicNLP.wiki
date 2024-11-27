@@ -24,3 +24,17 @@ If you need to get the indices instead of the actual texts, you can pass _return
     >>[[0, 4, 6], [1, 2, 3, 5], [7]]
 
 These indices are relative to the _texts_ list that is passed to the method.
+
+The clustering method uses [Affinity Propagation](https://scikit-learn.org/1.5/modules/generated/sklearn.cluster.AffinityPropagation.html) by default, but it is also possible to use [HDBSCAN](https://scikit-learn.org/1.5/modules/generated/sklearn.cluster.HDBSCAN.html) by passing _method="hdbscan"_. The cluster method takes same parameters into account as scikit-learn.
+
+    semantics.cluster(texts, llm, method="hdbscan")
+    >>[['dogs are funny', 'moon is big'], ['cars go fast', 'parrots like to eat', 'eagles soar in the skies'], ['cats play around', 'planes fly around', 'saturn is a planet']]
+
+## Parameters for Affinity Propagation
+
+damping=0.5, max_iter=200, convergence_iter=15, copy=True, preference=None, affinity='euclidean', verbose=False, random_state=None
+
+## Parameters for HDBSCAN
+
+min_cluster_size=2, min_samples=None, cluster_selection_epsilon=0.0, max_cluster_size=None, metric='euclidean', metric_params=None, alpha=1.0, algorithm='auto', leaf_size=40, n_jobs=None, cluster_selection_method='eom', allow_single_cluster=False, store_centers=None, copy=False
+
