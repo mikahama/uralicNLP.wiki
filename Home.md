@@ -18,3 +18,15 @@ Key Features
 - Language Support: Coverage of multiple Uralic languages, including Finnish, Estonian, Hungarian, Komi, Udmurt, and many others.
 - Dependency Parsing and Disambiguation: Identify grammatical structure and syntactic dependencies tailored for Uralic sentence structures.
 - Low-Resource Language Adaptation: Handle sparse linguistic data with data augmentation and model training strategies suited to low-resource environments.
+
+## Faster analysis and generation
+
+UralicNLP uses Pyhfst, which can also be installed with Cython support for faster processing times:
+
+    pip install cython
+    pip install --upgrade --force-reinstall pyhfst --no-cache-dir
+
+It is also possible to use HFST or HFST-DEV
+
+    pip install hfst
+    pip install hfst-dev
