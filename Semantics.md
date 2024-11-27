@@ -16,7 +16,7 @@ UralicNLP can cluster documents into semantically meaningful categories using LL
     semantics.cluster(texts, llm)
     >>[['dogs are funny', 'parrots like to eat', 'moon is big'], ['cats play around', 'cars go fast', 'planes fly around', 'eagles soar in the skies'], ['saturn is a planet']]
 
-This method will cluster texts into semantically similar clusters. You can use whichever LLM you want ([see more in the LLM documentation](https://github.com/mikahama/uralicNLP/wiki/Large-Language-Models)).
+This method will cluster texts into semantically similar clusters. You can use whichever LLM you want ([see more in the LLM documentation](https://github.com/mikahama/uralicNLP/wiki/Large-Language-Models)). **Note: A bigger LLM will give better results than what seen in the example.**
 
 If you need to get the indices instead of the actual texts, you can pass _return_ids=True_.
 
