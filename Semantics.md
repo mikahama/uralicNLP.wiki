@@ -38,3 +38,15 @@ damping=0.5, max_iter=200, convergence_iter=15, copy=True, preference=None, affi
 
 min_cluster_size=2, min_samples=None, cluster_selection_epsilon=0.0, max_cluster_size=None, metric='euclidean', metric_params=None, alpha=1.0, algorithm='auto', leaf_size=40, n_jobs=None, cluster_selection_method='eom', allow_single_cluster=False, store_centers=None, copy=False
 
+# Clustering endangered language texts
+
+To use the [_embed_endangered_ method](https://github.com/mikahama/uralicNLP/wiki/Large-Language-Models#embeddings-for-an-endangered-language) to do the clustering, you can use the following code.
+
+    from uralicNLP.llm import get_llm
+    from uralicNLP import semantics
+
+    llm = get_llm("roneneldan/TinyStories-33M")
+    endangered_texts = ["Ёртозь ёртовсь кудостонть.", "Теке сялгонзояк те касовксонть арасть.", "Истяяк арсеват.", "Атякштне, кунсолан, сыргойсть омбоцеде.", "Вальмаванть неявить ульцява ардыцят.", "Морат эрзянь моро?"]
+    semantics.cluster_endangered(endangered_texts, llm, "myv", "fin")
+    >>[['Теке сялгонзояк те касовксонть арасть.'], ['Атякштне, кунсолан, сыргойсть омбоцеде.'], ['Ёртозь ёртовсь кудостонть.', 'Истяяк арсеват.', 'Вальмаванть неявить ульцява ардыцят.', 'Морат эрзянь моро?']]
+
