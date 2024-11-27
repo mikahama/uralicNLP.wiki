@@ -16,6 +16,10 @@ In this example, the first parameter is the Erzya sentence to be disambiguated, 
 
 You may also pass _raise_exceptions=True_, in which case the process will result in an exception if some of the words are not in the FST or in the dictionary.
 
+Read more in my research paper:
+
+Hämäläinen, M. (2024) [DAG: Dictionary-Augmented Generation for Disambiguation of Sentences in Endangered Uralic Languages using ChatGPT](https://www.researchgate.net/publication/386137813_DAG_Dictionary-Augmented_Generation_for_Disambiguation_of_Sentences_in_Endangered_Uralic_Languages_using_ChatGPT). In _Proceedings of the 9th International Workshop on Computational Linguistics for Uralic Languages_
+
 # Rule-based disambiguation with CG
 
 **Note** this requires [VISL CG-3](https://github.com/GrammarSoft/cg3). The disambiguation process is simple.
