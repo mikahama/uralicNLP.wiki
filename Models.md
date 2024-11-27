@@ -35,3 +35,10 @@ It is possible to use your own transducer file on uralicNLP by passing a *filena
     uralicApi.generate("kissa+N+Pl+Nom", "fin", filename="/path_to_your/transducer.hfstol")
     uralicApi.analyze("kissat", "fin", filename="/path_to_your/transducer.hfstol")
     uralicApi.lemmatize("kissat", "fin", filename="/path_to_your/transducer.hfstol")
+
+## Model info
+
+Use **uralicApi.model_info(language)** to see information about the FSTs and CGs such as license and authors. If you know how to make this information more accurate, please don't hesitate to open an issue on GitHub.
+
+    from uralicNLP import uralicApi
+    uralicApi.model_info("fin")
