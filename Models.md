@@ -42,3 +42,13 @@ Use **uralicApi.model_info(language)** to see information about the FSTs and CGs
 
     from uralicNLP import uralicApi
     uralicApi.model_info("fin")
+
+## Access the HFST transducer
+
+If you need to get a lower level access to [the HFST transducer object](https://hfst.github.io/python/3.12.1/classhfst_1_1HfstTransducer.html), you can use the following code
+
+    from uralicNLP import uralicApi
+    sms_generator = uralicApi.get_transducer("sms", analyzer=False) #generator
+    sms_analyzer = uralicApi.get_transducer("sms", analyzer=True) #analyzer
+
+The same parameters can be used here as for *generate()* and *analyze()* to specify whether you want to use the normative or descriptive analyzers and so on. The defaults are *get_transducer(language, cache=True, analyzer=True, descriptive=True, dictionary_forms=True)*.
