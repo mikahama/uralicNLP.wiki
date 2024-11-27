@@ -18,7 +18,7 @@ You may also pass _raise_exceptions=True_, in which case the process will result
 
 # Rule-based disambiguation with CG
 
-**Note** this requires the models to be installed (see above) and VISL CG-3. The disambiguation process is simple.
+**Note** this requires [VISL CG-3](https://github.com/GrammarSoft/cg3). The disambiguation process is simple.
 
     from uralicNLP.cg3 import Cg3
     from uralicNLP import tokenizer
