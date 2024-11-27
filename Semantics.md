@@ -8,7 +8,7 @@ For semantics functionality, you need to install
 
 UralicNLP can cluster documents into semantically meaningful categories using LLM embeddings.
 
-    from uralicNLP.llm import [get_llm](https://github.com/mikahama/uralicNLP/wiki/Large-Language-Models)
+    from uralicNLP.llm import get_llm
     from uralicNLP import semantics
 
     llm = get_llm("roneneldan/TinyStories-33M")
