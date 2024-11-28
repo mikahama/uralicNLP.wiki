@@ -2,7 +2,7 @@ This section covers rule-based disambiguation and LLM-based disambiguation.
 
 # LLM-based disambiguation
 
-You can use an LLM to disambiguate a sentence. This uses FSTs to analyze every word in the sentence, a dictionary to translate every word to a majority language and an LLM. Dictionary look-up is very slow unless you configure MongoDB, [see some instructions in the dictionary page](https://github.com/mikahama/uralicNLP/wiki/Dictionaries#fast-dictionary-look-ups). In this case, pass _backend=MongoDictionary_ to _disambiguate_sentence_. 
+You can use an LLM to disambiguate a sentence. This uses FSTs to analyze every word in the sentence, a dictionary to translate every word to a majority language and an LLM. Dictionary look-up is very slow unless you configure MongoDB, [see some instructions on the dictionary page](https://github.com/mikahama/uralicNLP/wiki/Dictionaries#fast-dictionary-look-ups). In this case, pass _backend=MongoDictionary_ to _disambiguate_sentence_. 
 
     from uralicNLP.llm import get_llm, disambiguate_sentence
     llm = get_llm("chatgpt", "YOUR OPENAI API KEY")
