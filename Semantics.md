@@ -30,6 +30,10 @@ The clustering method uses [Affinity Propagation](https://scikit-learn.org/1.5/m
     semantics.cluster(texts, llm, method="hdbscan")
     >>[['dogs are funny', 'moon is big'], ['cars go fast', 'parrots like to eat', 'eagles soar in the skies'], ['cats play around', 'planes fly around', 'saturn is a planet']]
 
+This method is all in all outlined in the following paper that can be cited:
+
+**Hämäläinen, M., Rueter, J., & Alnajjar, K. (2024). [Analyzing Pokémon and Mario Streamers’ Twitch Chat with LLM-based User Embeddings.](https://aclanthology.org/2024.nlp4dh-1.48/) In Proceedings of the 4th International Conference on Natural Language Processing for Digital Humanities (pp. 499-503).**
+
 ## Parameters for Affinity Propagation
 
 damping=0.5, max_iter=200, convergence_iter=15, copy=True, preference=None, affinity='euclidean', verbose=False, random_state=None
