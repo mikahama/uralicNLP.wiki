@@ -27,9 +27,17 @@ To find translations in an endangered language dictionary to a certain language,
      uralicApi.get_translation("piânnai", "sms", "fin")
      >> ['koira']
 
+Notice that it's optional to give target language
+
+     from uralicNLP import uralicApi   
+     uralicApi.get_translation("piânnai", "sms")
+     >> {'sme': ['beana'], 'sjd': ['пе̄ннэ'], 'sju': ['biegˈŋja', 'dä̀rra'], 'rus': ['собака'], 'nob': ['hund'], 'eng': ['dog'], 'deu': ['Hund'], 'fin': ['koira']}
+
+
 The example above searches for the word piânnai in Skolt Sami dictionary and returns the translations in Finnish.
 
 # Fast Dictionary Look-ups
+**If _get_translation_ method is slow, all you need to do is to `pip install hfst`**
 
 By default, UralicNLP uses a TinyDB backend. This is easy as it does not require an external database server, but it can be extremely slow. For this reason, UralicNLP provides a [MongoDB backend](https://www.mongodb.com/download-center/community).
 
