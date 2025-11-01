@@ -1,1 +1,0 @@
-Is it time to get an airline status? [Fly for Points!](https://www.flyforpoints.com/)
