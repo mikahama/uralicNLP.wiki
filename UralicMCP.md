@@ -8,6 +8,8 @@ To start the MCP server, run:
 
 This will start the server and show the port it's listening. The server runs in streamable HTTP mode in http://localhost:8000/mcp.
 
+Hämäläinen, M. & Rueter, J. (2025) [UralicMCP: Turning LLMs into Experts in Endangered Languages with MCP](https://www.researchgate.net/publication/398478973_UralicMCP_Turning_LLMs_into_Experts_in_Endangered_Languages_with_MCP). In Lightning Proceedings of the 10th International Workshop on Computational Linguistics for Uralic Languages
+
 Example settings to connect to UralicMCP:
 
 <img width="559" height="1015" alt="uralicmcp_connection_example" src="https://github.com/user-attachments/assets/2c5df1cd-73d9-4ea9-ba30-9b3305ee50f4" />
