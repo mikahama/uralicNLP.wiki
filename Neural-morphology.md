@@ -2,9 +2,9 @@ UralicNLP can handle out-of-vocabulary words thanks to its new neural fallback f
 
 # Requirements
 
-[Natas](https://github.com/mikahama/natas) is needed for neural models
+[onmt_runner](https://github.com/mikahama/onmt_runner) is needed for neural models
 
-    pip install natas
+    pip install onmt_runner
 
 # How to use neural fallback
 
