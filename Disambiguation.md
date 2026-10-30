@@ -22,7 +22,7 @@ Hämäläinen, M. (2024) [DAG: Dictionary-Augmented Generation for Disambiguatio
 
 # Rule-based disambiguation with CG
 
-**Note** this requires [VISL CG-3](https://github.com/GrammarSoft/cg3). The disambiguation process is simple.
+The disambiguation process is simple.
 
     from uralicNLP.cg3 import Cg3
     from uralicNLP import tokenizer
