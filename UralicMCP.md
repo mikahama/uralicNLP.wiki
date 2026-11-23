@@ -14,6 +14,17 @@ Example settings to connect to UralicMCP:
 
 <img width="559" alt="uralicmcp_connection_example" src="https://github.com/user-attachments/assets/2c5df1cd-73d9-4ea9-ba30-9b3305ee50f4" />
 
+
+# JSON for LM Studio
+
+    {
+      "mcpServers": {
+        "UralicMCP": {
+          "url": "http://localhost:8000/mcp"
+        }
+      }
+    }
+
 # How to use with Jan.ai
 
 [Jan.ai](https://www.jan.ai/) is a neat tool that lets you run local LLMs and commercial LLMs over an API. Here's how to connect it to UralicMCP.
