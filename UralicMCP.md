@@ -2,6 +2,10 @@
 
 UralicNLP makes it possible to use transducers and dictionaries with an LLM through the MCP protocol. Generation, analysis, lemmatization, segmentation and dictionary lookup are supported.
 
+**New!** You can also use the deployed version: https://uralicmcp-rahti.rahtiapp.fi/mcp 
+
+.. or run the server locally
+
 To start the MCP server, run:
 
     python -m uralicNLP.uralicMCP
