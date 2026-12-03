@@ -4,6 +4,10 @@ You can use UralicNLP directly in ChatGPT if you install UralicNLP skill to it!
 
 <img width="1882" alt="image" src="https://github.com/user-attachments/assets/35b13a85-40a5-40d5-be88-6c36891f8301" />
 
+## Cite
+
+Hämäläinen, M. & Rueter, J. (2026) [UralicNLP LLM Skills Help AI Understand Endangered Languages](https://www.researchgate.net/publication/418536458_UralicNLP_LLM_Skills_Help_AI_Understand_Endangered_Languages). In _Lightning Proceedings of the 11th International Workshop on Computational Linguistics for Uralic Languages_. 
+
 ## Installing a skill
 
 Download a skill zip file for a language you are interested in from the [UralicNLP ChatGPT Skill list](https://github.com/mikahama/uralicNLP/releases/tag/2.1.1-ChatGPT). For example, for Erzya, download _uralicnlp-myv.zip_.
